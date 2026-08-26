@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #20241f;
+  background: #f6f5ef;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #275f46; }
+.shell { width: min(64rem, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0; }
+.nav { display: flex; gap: 1rem; flex-wrap: wrap; padding-bottom: 2rem; }
+.boundary { border-left: 0.3rem solid #275f46; padding-left: 1rem; }
