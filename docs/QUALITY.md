@@ -10,6 +10,7 @@ A change is done when the approved scope is implemented, canonical owners agree,
 - Browser input and hidden UI never grant authority.
 - Ordinary signup cannot create an administrator.
 - Secrets never enter the client bundle or repository.
+- Error responses never expose arbitrary internal messages, stack traces, SQL, provider details, or file paths.
 - Migration order and application are deterministic.
 - FOUNDATION contains no invented commercial schema or payment behavior.
 

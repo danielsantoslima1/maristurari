@@ -34,10 +34,10 @@ CREATE TABLE "account" (
   "scope" text,
   "password" text,
   "createdAt" timestamptz NOT NULL DEFAULT now(),
-  "updatedAt" timestamptz NOT NULL DEFAULT now(),
-  UNIQUE ("issuer", "accountId")
+  "updatedAt" timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX account_user_id_idx ON "account" ("userId");
+CREATE UNIQUE INDEX "account_issuer_accountId_uidx" ON "account" ("issuer", "accountId");
 
 CREATE TABLE "verification" (
   "id" text PRIMARY KEY,

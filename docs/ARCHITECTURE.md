@@ -2,7 +2,7 @@
 
 ## Stack and boundaries
 
-The application is a TypeScript modular full-stack monolith using React 19.2.8 and React Router 8.3.0 in Framework Mode, with SSR on Node.js 24.16.x. Plain CSS is the presentation baseline. Public, client, admin, auth, database, and configuration concerns are separate modules.
+The application is a TypeScript modular full-stack monolith using React 19.2.8 and React Router 8.3.0 in Framework Mode, with SSR on Node.js 24.20.x LTS. Plain CSS is the presentation baseline. Public, client, admin, auth, database, and configuration concerns are separate modules.
 
 Route loaders are server authority boundaries. `/cliente` validates a Better Auth session. `/admin` additionally queries active membership in `admin_principal`; UI visibility is never authorization.
 
@@ -20,7 +20,7 @@ There are no external product integrations in FOUNDATION. Docker is the portable
 
 ## Environment and secrets
 
-`DATABASE_URL`, `BETTER_AUTH_SECRET`, and `BETTER_AUTH_URL` are required server-only values and fail clearly when absent or malformed. `PORT` is optional server-only. Only `PUBLIC_APP_NAME` is classified client-safe. Server modules never export secrets to route data or browser code. `.env` variants, key material, and secret directories are ignored.
+`DATABASE_URL`, `BETTER_AUTH_SECRET`, and `BETTER_AUTH_URL` are required server-only values and fail once when the server runtime loads, before requests are accepted. `PORT` is optional server-only and defaults to 3000. Only `PUBLIC_APP_NAME` is classified client-safe. Production build does not require runtime secrets. Server modules never export secrets to route data or browser code. `.env` variants, key material, and secret directories are ignored.
 
 ## Dependency rationale
 

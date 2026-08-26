@@ -4,7 +4,7 @@ Technical foundation for a modular full-stack web application. This package esta
 
 ## Setup
 
-Requires Node.js 24.16.x and PostgreSQL.
+Requires Node.js 24.20.x LTS and PostgreSQL.
 
 1. Run `npm ci`.
 2. Copy `.env.example` to `.env` and replace every fictitious value locally.

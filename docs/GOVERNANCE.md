@@ -4,7 +4,7 @@
 
 Agents may implement approved scope and reversible local changes. Human approval is required for commercial rule decisions, administrator identities/grants, new production dependencies, architecture boundary changes, external services, deployment, destructive Git operations, and merge to `main`.
 
-When rules conflict, explicit current human instructions override canonical documents; canonical owners override convenience and local comments. Stop at only the material unresolved decision, record it in `PROJECT_STATUS.md`, and continue independent safe work.
+When a new instruction conflicts with an approved rule, identify the existing canonical rule and the new instruction, explain the conflict and its impact, and do not execute the conflicting part. Request a human decision to replace the rule, create an explicit exception, or keep the existing rule. No approved rule may be overwritten silently. Canonical owners prevail over convenience and local comments.
 
 ## Dependency and architecture gates
 

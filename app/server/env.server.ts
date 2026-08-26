@@ -22,7 +22,7 @@ export function parseServerEnv(source: NodeJS.ProcessEnv): ServerEnv {
   }
   const authUrl = required(source, "BETTER_AUTH_URL");
   const databaseUrl = required(source, "DATABASE_URL");
-  const portText = source.PORT?.trim() || "5173";
+  const portText = source.PORT?.trim() || "3000";
   const port = Number(portText);
   if (!Number.isInteger(port) || port < 1 || port > 65535) {
     throw new Error("Invalid PORT: expected an integer between 1 and 65535");

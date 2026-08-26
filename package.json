@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=24.16.0 <25"
+    "node": ">=24.20.0 <25"
   },
   "scripts": {
     "dev": "react-router dev",
@@ -28,7 +28,7 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@react-router/dev": "8.3.0",
-    "@types/node": "26.3.0",
+    "@types/node": "24.13.3",
     "@types/pg": "8.23.1",
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.5",

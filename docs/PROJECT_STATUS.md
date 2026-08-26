@@ -2,6 +2,6 @@
 
 - Phase: FOUNDATION
 - Branch: `feat/foundation`
-- Last checkpoint: application baseline verified with clean install, checks, production build, and public-route smoke test
-- Next gate: stakeholder validation of authentication entry points and the three initial administrator identities
-- Blocker: administrator user IDs are not yet supplied; no admin grants can be created safely
+- Last checkpoint: FOUNDATION hardened and verified against disposable PostgreSQL 18.6 and Better Auth flows
+- Next gate: human approval of the operational bootstrap procedure and identities for the three initial administrators
+- Blocker: none

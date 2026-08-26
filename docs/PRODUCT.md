@@ -1,19 +1,29 @@
 # Product
 
-## Vision and users
+## Vision and access
 
-Maristurari will provide a web experience split into public discovery, authenticated customer activity, and protected administration. The detailed commercial product is intentionally deferred.
+Maristurari is a decoration and party-item rental business. Its web application separates an indexable public catalog, self-registered customer accounts, and protected administration.
 
-## Areas and behavior
+- **CONFIRMED:** the public area is indexable; `/cliente` requires a server-validated customer session.
+- **CONFIRMED:** three initial administrator accounts will have equal permissions; public signup never creates an administrator, and `/admin` requires server-side membership.
 
-- **CONFIRMED — Public:** anonymous content is reachable without a session.
-- **CONFIRMED — Client:** `/cliente` requires a server-validated session.
-- **CONFIRMED — Admin:** `/admin` requires both a server-validated session and active administrator membership.
-- **CONFIRMED:** ordinary signup can create only an ordinary user; it cannot grant administration.
-- **CONFIRMED:** the first three administrators have equal permissions.
-- **PENDING:** identities of the three initial administrators and the reviewed operational grant procedure.
-- **PENDING:** final navigation, content, accessibility copy, and visual design.
-- **PENDING:** booking, cancellation, fine, deposit, travel, social and payment rules.
-- **PROVISIONAL:** Mercado Pago is the indicated future payment integration, to be implemented only after commercial rules are validated and as the last major feature.
+## Catalog and rental proposal
 
-No behavior in this foundation should be interpreted as confirmation of pending commercial rules.
+- **PROVISIONAL:** products expose availability by date and may use aggregated stock or individually tracked units.
+- **PROVISIONAL:** each product defines its rental period in calendar days; the current proposal adds a configurable operational margin by product or category.
+- **PROVISIONAL:** if a previous customer's delay prevents the next reservation, offer a customer-approved equivalent substitution or refund the affected item, with full cancellation available when that item is essential.
+- **PROVISIONAL:** a package is a base composition; it may be combined with a theme, and the company defines the products in each package/theme combination. Customers may add extras.
+- **PROVISIONAL:** “Monte sua Festa” supports composition from individual items.
+
+## Service, logistics, and communication
+
+- **PROVISIONAL:** supported modalities are customer pickup, delivery/collection, and setup/teardown.
+- **PROVISIONAL:** Ribeirão Preto has no travel fee; initial service reaches approximately 200 km. Outside the city, logistics currently combines a fixed component and distance based on the real number of trips.
+- **PROVISIONAL:** social publishing starts from shared base content with network-specific adjustments.
+
+## Open commercial validation
+
+- **PENDING:** owner validation of proportional cancellation, deposit, fines, amounts, payment rules, and other commercial parameters.
+- **PROVISIONAL:** Mercado Pago remains only the indicated future integration; payment will be the last major functionality after commercial validation.
+
+This is the concise current rule set, not a validation form or decision history.
