@@ -1,7 +1,7 @@
 # Project Status
 
-- Phase: FOUNDATION
-- Branch: `feat/foundation`
-- Last checkpoint: FOUNDATION hardened and verified against disposable PostgreSQL 18.6 and Better Auth flows
-- Next gate: human approval of the operational bootstrap procedure and identities for the three initial administrators
-- Blocker: none
+- Phase: AUTHENTICATION & SESSION UX
+- Branch: `feat/auth-session-ux`
+- Last checkpoint: customer sessions and administrative TOTP flows validated against disposable PostgreSQL 18.6
+- Next gate: choose the external email delivery provider and production sending policy
+- Blocker: email verification and password recovery delivery await that gate

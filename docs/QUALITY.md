@@ -11,6 +11,11 @@ A change is done when the approved scope is implemented, canonical owners agree,
 - Ordinary signup cannot create an administrator.
 - Secrets never enter the client bundle or repository.
 - Error responses never expose arbitrary internal messages, stack traces, SQL, provider details, or file paths.
+- External post-auth redirects are rejected; only approved internal client/admin paths are accepted.
+- Admin access requires an active server-side membership and enabled MFA on a fully established Better Auth session.
+- MFA login does not establish an authenticated session before the second factor, and backup codes are single-use.
+- Unverified email does not block ordinary client access; explicit verified-email guards fail closed.
+- Logout revokes the server session, and private loaders resolve authority before rendering data.
 - Migration order and application are deterministic.
 - FOUNDATION contains no invented commercial schema or payment behavior.
 

@@ -8,7 +8,11 @@ Route loaders are server authority boundaries. `/cliente` validates a Better Aut
 
 ## Authentication and authorization
 
-Better Auth 1.7.1 owns credentials and server sessions through `/api/auth/*`. The browser supplies session cookies, never trusted roles. Administrator membership is not an accepted signup field and has no public mutation endpoint. A separate membership table preserves a future path to richer authorization and MFA without committing to either now.
+Better Auth 1.7.1 owns password hashing, credentials, TOTP, backup codes, cookies, and server sessions through `/api/auth/*`; no parallel session exists. Email/password signup uses `autoSignIn: false` and does not require verified email. The browser supplies cookies, never trusted roles. Administrator membership is not an accepted signup field and has no public mutation endpoint.
+
+Administrative authorization requires a valid completed Better Auth session, active `admin_principal` membership, and enabled TOTP. Enrollment uses the official two-factor plugin with verification required and no trusted-device bypass. Enabling MFA ends existing sessions so the next login must complete its second factor; disabling MFA immediately makes the account ineligible for `/admin` without changing membership.
+
+Post-auth redirects accept only approved internal `/cliente` and `/admin` paths, otherwise falling back to `/cliente`. Better Auth origin and CSRF protections remain enabled, with the configured application origin explicitly trusted.
 
 ## Persistence
 
@@ -16,7 +20,7 @@ PostgreSQL is accessed through `pg` 8.23.0 with a bounded pool and explicit para
 
 ## Integrations and deployment
 
-There are no external product integrations in FOUNDATION. Docker is the portable deployment boundary; production will use managed PostgreSQL. No deployment automation is included. Mercado Pago remains a future architecture indication, not an implemented integration.
+Email delivery is a pending server-only boundary: verification and recovery are confirmed product flows, but no sender implementation or user-facing action exists until the provider gate. Docker is the portable deployment boundary; production will use managed PostgreSQL. No deployment automation is included. Mercado Pago remains a future architecture indication, not an implemented integration.
 
 ## Environment and secrets
 

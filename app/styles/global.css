@@ -7,7 +7,28 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; }
-a { color: #275f46; }
+a { color: #275f46; text-underline-offset: 0.2em; }
+button, input, select { font: inherit; }
+button, input, select { min-height: 2.75rem; }
+button { border: 0; border-radius: 0.35rem; padding: 0.65rem 1rem; color: white; background: #275f46; cursor: pointer; }
+button:disabled { cursor: wait; opacity: 0.65; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 0.2rem solid #b05c2c; outline-offset: 0.15rem; }
 .shell { width: min(64rem, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0; }
 .nav { display: flex; gap: 1rem; flex-wrap: wrap; padding-bottom: 2rem; }
 .boundary { border-left: 0.3rem solid #275f46; padding-left: 1rem; }
+.auth-card { width: min(30rem, 100%); padding: 1.5rem; border: 1px solid #c9c8c0; border-radius: 0.5rem; background: white; }
+.auth-card.wide { width: min(44rem, 100%); }
+.form-field { display: grid; gap: 0.35rem; margin: 1rem 0; }
+.form-field input, .form-field select { width: 100%; border: 1px solid #74776f; border-radius: 0.3rem; padding: 0.55rem; }
+.status { padding: 0.75rem; border-radius: 0.35rem; }
+.status.error { color: #751b1b; background: #ffe8e8; }
+.status.success { color: #174e2b; background: #e6f5eb; }
+.status.notice { color: #5b4313; background: #fff4d6; }
+.private-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.eyebrow { margin-bottom: 0.25rem; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.button-secondary { color: #275f46; border: 1px solid #275f46; background: transparent; }
+.button-danger { background: #8a2727; }
+.enrollment { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #c9c8c0; }
+.secret-value { display: block; overflow-wrap: anywhere; padding: 0.75rem; background: #f0efe9; }
+.backup-codes { columns: 2; padding-left: 1.5rem; }
+@media (max-width: 34rem) { .private-header { align-items: flex-start; flex-direction: column; } .backup-codes { columns: 1; } }

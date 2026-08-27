@@ -17,4 +17,8 @@ Deleting a user cascades to owned sessions, accounts, and administrator membersh
 
 `schema_migration` records each ordered migration filename once. It is infrastructure state, not a commercial entity.
 
+## Multi-factor authentication
+
+The official Better Auth two-factor plugin adds the non-authoritative display state `user.twoFactorEnabled` and owns `twoFactor`, keyed by a stable ID and related to one user. It stores protected TOTP and backup-code material, enrollment verification state, failed-attempt count, and optional lockout expiry. TOTP secrets and backup codes are never route loader data, logs, analytics, or durable browser storage.
+
 No Product, Reservation, Payment, Fine, Deposit, Social, or Travel entity is defined. Their semantics, ownership, relations, and constraints remain pending product decisions.

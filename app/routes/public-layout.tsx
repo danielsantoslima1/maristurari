@@ -5,8 +5,8 @@ export default function PublicLayout() {
     <main className="shell">
       <nav className="nav" aria-label="Áreas da aplicação">
         <Link to="/">Público</Link>
-        <Link to="/cliente">Cliente</Link>
-        <Link to="/admin">Admin</Link>
+        <Link to="/entrar">Entrar</Link>
+        <Link to="/cadastro">Criar conta</Link>
       </nav>
       <Outlet />
     </main>

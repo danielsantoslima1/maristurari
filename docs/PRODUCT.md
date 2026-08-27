@@ -7,6 +7,15 @@ Maristurari is a decoration and party-item rental business. Its web application 
 - **CONFIRMED:** the public area is indexable; `/cliente` requires a server-validated customer session.
 - **CONFIRMED:** three initial administrator accounts will have equal permissions; public signup never creates an administrator, and `/admin` requires server-side membership.
 
+## Authentication and account security
+
+- **CONFIRMED:** customers primarily authenticate with email and password and may use the authenticated area before email confirmation. Future sensitive operations may require confirmed email.
+- **CONFIRMED:** visitors can browse the public catalog, packages, and future “Monte sua Festa” flow without login; an account becomes required only at future reservation completion.
+- **CONFIRMED:** email verification and password recovery use links delivered by email. The provider, sending domain, costs, credentials, retention, logs, and production configuration remain a **PENDING** external technical decision, so delivery is not operational yet.
+- **CONFIRMED:** Google and Apple login may be supported by the architecture later but are not implemented now.
+- **CONFIRMED:** administrative privilege comes exclusively from `admin_principal`; the three initial administrators have equal privileges and no public admin signup exists.
+- **CONFIRMED:** every administrator must use MFA on every new login. The initial factor is TOTP through an authenticator app, without SMS, with single-use backup codes for recovery. Customers may enable the same MFA voluntarily.
+
 ## Catalog and rental proposal
 
 - **PROVISIONAL:** products expose availability by date and may use aggregated stock or individually tracked units.
@@ -23,7 +32,7 @@ Maristurari is a decoration and party-item rental business. Its web application 
 
 ## Open commercial validation
 
-- **PENDING:** owner validation of proportional cancellation, deposit, fines, amounts, payment rules, and other commercial parameters.
+- **PROVISIONAL:** proportional cancellation, deposit, fines, amounts, payment rules, and other commercial parameters await owner validation.
 - **PROVISIONAL:** Mercado Pago remains only the indicated future integration; payment will be the last major functionality after commercial validation.
 
 This is the concise current rule set, not a validation form or decision history.
